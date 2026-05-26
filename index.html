@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>音ゲープロフィールカード</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- 左 -->
+    <section class="left-panel">
+
+      <h1 class="title">Player Name</h1>
+
+      <input
+        id="playerNameInput"
+        type="text"
+        placeholder="プレイヤー名を入力"
+      />
+
+      <label>メイン機種</label>
+
+      <select id="mainGameInput">
+
+          <option value="">
+             選択してください
+          </option>
+
+          <option value="IIDX">
+            IIDX
+          </option>
+
+          <option value="DDR">
+            DDR
+          </option>
+
+          <option value="SOUND VOLTEX">
+            SOUND VOLTEX
+          </option>
+
+          <option value="GITADORA">
+            GITADORA
+          </option>
+
+          <option value="jubeat">
+            jubeat
+          </option>
+
+          <option value="pop'n music">
+            pop'n music
+          </option>
+
+          <option value="maimai">
+            maimai
+          </option>
+
+          <option value="CHUNITHM">
+            CHUNITHM
+          </option>
+
+          <option value="オンゲキ">
+            オンゲキ
+          </option>
+
+          <option value="太鼓の達人">
+            太鼓の達人
+          </option>
+  
+        </select>
+
+      <label>Twitter ID</label>
+
+      <label>アイコン画像（任意）</label>
+
+      <input
+        id="iconInput"
+        type="file"
+        accept="image/*"
+      />
+
+      <input
+        id="twitterInput"
+        type="text"
+        placeholder="@xxxx"
+      />
+
+    <div class="preview-box">
+
+      <img
+        id="iconPreview"
+        src=""
+        alt="アイコン"
+        class="icon"
+      />
+
+      <p id="playerNamePreview">
+        Player Name
+      </p>
+
+      <p id="mainGamePreview">
+        Main Game
+      </p>
+
+      <p id="twitterPreview">
+        @Twitter
+      </p>
+
+    </div>
+
+  </section>
+
+    <!-- 右 -->
+    <section class="right-panel">
+
+      <h1 class="title">所属エリア</h1>
+
+      <input
+        id="areaInput"
+        type="text"
+        placeholder="例：東京都"
+      />
+
+      <div class="preview-box">
+
+        <p id="areaPreview">
+          所属エリア
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* 全体 */
+.container {
+  display: flex;
+  gap: 40px;
+
+  padding: 40px;
+}
+
+/* 左右 */
+.left-panel,
+.right-panel {
+  flex: 1;
+}
+
+/* 見出し */
+.title {
+  font-size: 44px;
+
+  font-style: italic;
+
+  border-bottom: 2px solid white;
+
+  display: inline-block;
+
+  margin-bottom: 24px;
+
+  letter-spacing: 1px;
+}
+
+/* 入力欄 */
+input {
+  width: 100%;
+
+  font-size: 18px;
+
+  padding: 12px;
+
+  margin-bottom: 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:  #2a2a2a;
+
+  color: white;
+}
+
+/* プレビュー */
+.preview-box {
+  border: 1px solid #444;
+
+  background: #1a1a1a;
+
+  padding: 24px;
+
+  min-height: 180px;
+
+  border-radius: 16px;
+
+  box-shadow:
+     0 0 12px rgba(255,255,255,0.08);
+}
+
+/* 見やすく*/
+label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 16px;
+}
+
+.preview-box {
+  border: 1px solid #444;
+
+  background: #1a1a1a;
+
+  padding: 24px;
+
+  min-height: 180px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 0 12px rgba(255,255,255,0.08);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: flex-start;
+}
+
+/* previewの文字 */
+.preview-box p {
+  margin: 10px 0;
+
+  font-size: 22px;
+}
+
+select {
+  width: 100%;
+
+  font-size: 18px;
+
+  padding: 12px;
+
+  margin-bottom: 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #2a2a2a;
+
+  color: white;
+}
+
+.icon {
+  width: 140px;
+
+  height: 140px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  display: none;
+
+  margin-bottom: 20px;
+
+  border: 2px solid #555;
+}

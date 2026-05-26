@@ -1,0 +1,20 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+
+# Node（あとでReactやViteにした時にも使える）
+node_modules/
+dist/
+
+# 環境ファイル
+.env
+
+# 一時ファイル
+*.log
+
+# Python（もし同じフォルダで使う時）
+__pycache__/
+*.pyc
