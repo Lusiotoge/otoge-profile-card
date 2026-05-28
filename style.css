@@ -9,7 +9,6 @@ body {
 .container {
   display: flex;
   gap: 40px;
-
   padding: 40px;
 }
 
@@ -22,108 +21,60 @@ body {
 /* 見出し */
 .title {
   font-size: 44px;
-
   font-style: italic;
-
   border-bottom: 2px solid white;
-
   display: inline-block;
-
   margin-bottom: 24px;
-
   letter-spacing: 1px;
 }
 
 /* 入力欄 */
-input {
+input,
+select {
   width: 100%;
-
   font-size: 18px;
-
   padding: 12px;
-
   margin-bottom: 20px;
-
   border: none;
-
   border-radius: 10px;
-
-  background:  #2a2a2a;
-
+  background: #2a2a2a;
   color: white;
+  box-sizing: border-box;
 }
 
-/* プレビュー */
-.preview-box {
-  border: 1px solid #444;
-
-  background: #1a1a1a;
-
-  padding: 24px;
-
-  min-height: 180px;
-
-  border-radius: 16px;
-
-  box-shadow:
-     0 0 12px rgba(255,255,255,0.08);
-}
-
-/* 見やすく*/
+/* ラベル */
 label {
   display: block;
-
   margin-bottom: 8px;
-
   font-size: 16px;
 }
 
+/* カード */
 .preview-box {
   border: 1px solid #444;
 
   background: #1a1a1a;
 
-  padding: 24px;
-
-  min-height: 180px;
-
   border-radius: 16px;
 
+  padding: 32px;
+
+  min-height: 240px;
+
+  color: white;
+
   box-shadow:
-    0 0 12px rgba(255,255,255,0.08);
-
-  display: flex;
-
-  flex-direction: column;
-
-  justify-content: flex-start;
+    0 0 12px rgba(255, 255, 255, 0.08);
 }
 
-/* previewの文字 */
+/* カードの文字 */
 .preview-box p {
   margin: 10px 0;
 
   font-size: 22px;
 }
 
-select {
-  width: 100%;
-
-  font-size: 18px;
-
-  padding: 12px;
-
-  margin-bottom: 20px;
-
-  border: none;
-
-  border-radius: 10px;
-
-  background: #2a2a2a;
-
-  color: white;
-}
-
+/* アイコン */
 .icon {
   width: 140px;
 
@@ -138,4 +89,38 @@ select {
   margin-bottom: 20px;
 
   border: 2px solid #555;
+}
+
+.status-row {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 12px;
+}
+
+.status-icon {
+  width: 36px;
+
+  height: 36px;
+
+  border-radius: 10px;
+
+  background: #333;
+
+  border: 1px solid #555;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 12px;
+
+  color: #bbb;
+
+  flex-shrink: 0;
 }

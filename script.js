@@ -98,3 +98,133 @@ iconInput.addEventListener(
 
   }
 );
+
+const bgColorInput =
+  document.getElementById("bgColorInput");
+
+const lineColorInput =
+  document.getElementById("lineColorInput");
+
+const previewBox =
+  document.querySelector(".preview-box");
+
+bgColorInput.addEventListener(
+  "input",
+  function () {
+
+    previewBox.style.background =
+      bgColorInput.value;
+
+  }
+);
+
+lineColorInput.addEventListener(
+  "input",
+  function () {
+
+    previewBox.style.setProperty(
+      "--line-color",
+      lineColorInput.value
+    );
+
+  }
+);
+
+const maimaiRatingInput =
+  document.getElementById(
+    "maimaiRatingInput"
+  );
+
+const maimaiDanInput =
+  document.getElementById(
+    "maimaiDanInput"
+  );
+
+const maimaiVsInput =
+  document.getElementById(
+    "maimaiVsInput"
+  );
+
+const maimaiRatingPreview =
+  document.getElementById(
+    "maimaiRatingPreview"
+  );
+
+const maimaiDanPreview =
+  document.getElementById(
+    "maimaiDanPreview"
+  );
+
+const maimaiVsPreview =
+  document.getElementById(
+    "maimaiVsPreview"
+  );
+
+/* 更新 */
+function updateMaimaiPreview() {
+
+  if (
+    maimaiRatingInput.value === ""
+  ) {
+
+    maimaiRatingPreview.textContent =
+      "Rating --";
+
+  } else {
+
+    maimaiRatingPreview.textContent =
+      "Rating " +
+      maimaiRatingInput.value;
+
+  }
+
+  if (
+    maimaiDanInput.value === ""
+  ) {
+
+    maimaiDanPreview.textContent =
+      "Dani Class 初心者";
+
+  } else {
+
+    maimaiDanPreview.textContent =
+      "段位 " +
+      maimaiDanInput.value;
+
+  }
+
+  if (
+    maimaiVsInput.value === ""
+  ) {
+
+    maimaiVsPreview.textContent =
+      "オトモダチ対戦ランク --";
+
+  } else {
+
+    maimaiVsPreview.textContent =
+      "オトモダチ対戦ランク " +
+      maimaiVsInput.value;
+
+  }
+
+}
+
+/* 入力監視 */
+maimaiRatingInput.addEventListener(
+  "input",
+  updateMaimaiPreview
+);
+
+maimaiDanInput.addEventListener(
+  "change",
+  updateMaimaiPreview
+);
+
+maimaiVsInput.addEventListener(
+  "input",
+  updateMaimaiPreview
+);
+
+/* 最初に表示 */
+updateMaimaiPreview();
