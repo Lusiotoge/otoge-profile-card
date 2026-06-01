@@ -397,6 +397,11 @@ function setMaimaiRatingColor(
       "2"
     );
 
+    maimaiRatingPreview.style.textShadow =
+      "0 0 6px #ffffff," +
+      "0 0 12px #ff66cc," +
+      "0 0 18px #ff99dd";
+
     return;
 
   }
@@ -511,6 +516,11 @@ function setChuniRatingColor(
       "2"
     );
 
+    chuniRatingPreview.style.textShadow =
+      "0 0 6px #ffffff," +
+      "0 0 12px #bb66ff," +
+      "0 0 18px #d59cff";
+
     return;
 
   }
@@ -585,5 +595,305 @@ function setChuniRatingColor(
       "#e9dacb";
 
   }
+
+}
+
+/* =======================
+   Ongeki レート色
+======================= */
+function setOngekiRatingColor(
+  rating
+) {
+
+  ongekiRatingPreview.className =
+    "";
+
+  const text =
+    "Rating " +
+    rating;
+
+  if (rating >= 22.000) {
+
+    setRainbowText(
+      ongekiRatingPreview,
+      text,
+      "2"
+    );
+
+    ongekiRatingPreview.classList.add(
+      "glow-strong"
+      );
+
+      return;
+
+  }
+
+  /* 虹② */
+  if (rating >= 21.000) {
+
+    setRainbowText(
+      ongekiRatingPreview,
+      text,
+      "2"
+    );
+
+    return;
+
+  }
+
+  if (rating >= 20.000) {
+
+    setRainbowText(
+      ongekiRatingPreview,
+      text,
+      "1"
+    );
+
+    ongekiRatingPreview.classList.add(
+      "glow-strong"
+    );
+
+    return;
+
+}
+
+  /* 虹① */
+  if (rating >= 19.000) {
+
+    setRainbowText(
+      ongekiRatingPreview,
+      text,
+      "1"
+    );
+
+    ongekiRatingPreview.classList.add(
+      "glow-soft"
+    );
+
+    return;
+
+  }
+
+  /* 通常 */
+  ongekiRatingPreview.textContent =
+    text;
+
+  if (rating < 4.000) {
+
+    /* 水色 */
+    ongekiRatingPreview.style.color =
+      "#7dd3fc";
+
+  } else if (
+    rating < 7.000
+  ) {
+
+    /* 緑 */
+    ongekiRatingPreview.style.color =
+      "#22c55e";
+
+  } else if (
+    rating < 9.000
+  ) {
+
+    /* 橙 */
+    ongekiRatingPreview.style.color =
+      "#f97316";
+
+  } else if (
+    rating < 11.000
+  ) {
+
+    /* 赤 */
+    ongekiRatingPreview.style.color =
+      "#ef4444";
+
+  } else if (
+    rating < 13.000
+  ) {
+
+    /* 紫 */
+    ongekiRatingPreview.style.color =
+      "#a855f7";
+
+  } else if (
+    rating < 15.000
+  ) {
+
+    /* 銅 */
+    ongekiRatingPreview.style.color =
+      "#b87333";
+
+  } else if (
+    rating < 17.000
+  ) {
+
+    /* 銀 */
+    ongekiRatingPreview.style.color =
+      "#c0c0c0";
+
+  } else if (
+    rating < 18.000
+  ) {
+
+    /* 金 */
+    ongekiRatingPreview.style.color =
+      "#ffd700";
+
+  } else if (
+    rating < 19.000
+  ) {
+
+    /* 白金 */
+    ongekiRatingPreview.style.color =
+      "#f8fafc";
+
+  }
+
+}
+
+const ongekiRatingInput =
+  document.getElementById(
+    "ongekiRating"
+  );
+
+const ongekiRatingPreview =
+  document.getElementById(
+    "ongekiRatingPreview"
+  );
+
+const ongekiLevelInput =
+  document.getElementById(
+    "ongekiLevel"
+  );
+
+const ongekiShooterPointInput =
+  document.getElementById(
+    "ongekiShooterPoint"
+  );
+
+const ongekiLevelPreview =
+  document.getElementById(
+    "ongekiLevelPreview"
+  );
+
+const ongekiShooterPreview =
+  document.getElementById(
+    "ongekiShooterPreview"
+  );
+
+ongekiRatingInput.addEventListener(
+  "input",
+  updateOngekiPreview
+);
+
+ongekiLevelInput.addEventListener(
+  "input",
+  updateOngekiPreview
+);
+
+ongekiShooterPointInput.addEventListener(
+  "input",
+  updateOngekiPreview
+);
+
+updateOngekiPreview();
+
+function updateOngekiPreview() {
+
+  if (
+    ongekiRatingInput.value === ""
+  ) {
+
+    ongekiRatingPreview.textContent =
+      "Rating --";
+
+  } else {
+
+    setOngekiRatingColor(
+      Number(
+        ongekiRatingInput.value
+      )
+    );
+
+  }
+
+  /* レベル */
+  if (
+    ongekiLevelInput.value === ""
+  ) {
+
+    ongekiLevelPreview.textContent =
+      "プレイヤーレベル --";
+
+  } else {
+
+    ongekiLevelPreview.textContent =
+      "プレイヤーレベル " +
+      ongekiLevelInput.value;
+
+  }
+
+  /* シューター */
+  if (
+    ongekiShooterPointInput.value === ""
+  ) {
+
+    ongekiShooterPreview.textContent =
+      "シューターランク --";
+
+  } else {
+
+    setShooterRank(
+      Number(
+        ongekiShooterPointInput.value
+      )
+    );
+
+  }
+
+}
+
+
+function setShooterRank(
+  point
+) {
+
+  let rank =
+    "新入生";
+
+  if (point >= 200) rank = "十級";
+  if (point >= 500) rank = "九級";
+  if (point >= 1000) rank = "八級";
+  if (point >= 1500) rank = "七級";
+  if (point >= 2000) rank = "六級";
+  if (point >= 2500) rank = "五級";
+  if (point >= 3000) rank = "四級";
+  if (point >= 3500) rank = "三級";
+  if (point >= 4000) rank = "二級";
+  if (point >= 4500) rank = "一級";
+
+  if (point >= 5000) rank = "初段";
+  if (point >= 6000) rank = "二段";
+  if (point >= 7000) rank = "三段";
+  if (point >= 8000) rank = "四段";
+  if (point >= 9000) rank = "五段";
+  if (point >= 10000) rank = "六段";
+  if (point >= 11000) rank = "七段";
+  if (point >= 12000) rank = "八段";
+  if (point >= 13000) rank = "九段";
+  if (point >= 14000) rank = "十段";
+
+  if (point >= 15000) rank = "奏伝";
+  if (point >= 17000) rank = "奏華";
+  if (point >= 19000) rank = "奏夢";
+  if (point >= 20000) rank = "奏星";
+
+  ongekiShooterPreview.textContent =
+    "シューターランク " +
+    rank +
+    " (" +
+    point +
+    ")";
 
 }

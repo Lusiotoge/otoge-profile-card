@@ -156,3 +156,152 @@ label {
 .rainbow-bold-4 { color:#00d95a; }
 .rainbow-bold-5 { color:#0099ff; }
 .rainbow-bold-6 { color:#7a3cff; }
+
+
+.game-title {
+
+  font-weight: 700;
+
+  font-style: italic;
+
+  font-size: 20px;
+
+  letter-spacing: 1px;
+
+  margin-top: 18px;
+
+  margin-bottom: 8px;
+
+}
+
+
+/* =========================
+   機種タイトル
+========================= */
+
+.game-title {
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  font-style: italic;
+
+  letter-spacing: 1.5px;
+
+  margin-top: 18px;
+
+  margin-bottom: 10px;
+
+  display: inline-block;
+
+  padding-bottom: 4px;
+
+  border-bottom: 2px solid;
+
+}
+
+
+/* maimai */
+.maimai-title {
+
+  color: #ff2d96;
+
+  border-bottom-color:
+    #ff2d96;
+
+  text-shadow:
+    0 0 6px rgba(
+      255,
+      45,
+      150,
+      0.45
+    );
+
+}
+
+
+/* CHUNITHM */
+.chuni-title {
+
+  color: #8f55ff;
+
+  border-bottom-color:
+    #8f55ff;
+
+  text-shadow:
+    0 0 6px rgba(
+      143,
+      85,
+      255,
+      0.45
+    );
+
+}
+
+
+/* オンゲキ */
+.ongeki-title {
+
+  color: #98ff3f;
+
+  border-bottom-color:
+    #98ff3f;
+
+  text-shadow:
+    0 0 6px rgba(
+      152,
+      255,
+      63,
+      0.45
+    );
+
+}
+
+
+/* =========================
+   レート虹エフェクト
+========================= */
+
+.glow-soft {
+
+  text-shadow:
+    0 0 4px rgba(
+      255,
+      255,
+      255,
+      0.55
+    ),
+    0 0 8px rgba(
+      255,
+      255,
+      255,
+      0.35
+    );
+
+}
+
+
+.glow-strong {
+
+  text-shadow:
+    0 0 5px rgba(
+      255,
+      255,
+      255,
+      0.7
+    ),
+    0 0 10px rgba(
+      255,
+      255,
+      255,
+      0.5
+    ),
+    0 0 18px rgba(
+      255,
+      255,
+      255,
+      0.35
+    );
+
+}

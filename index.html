@@ -352,11 +352,13 @@
         type="text"
         placeholder="例：A5"
       />
+
+      <!-- ここまで maimai -->
   
-      <!-- プレビュー画面 -->
+      <!-- 各機種プレビュー画面 -->
       <div class="preview-box">
 
-        <p>
+        <p class="game-title">
           maimai
         </p>
 
@@ -383,7 +385,7 @@
             オトモダチ対戦ランク --
           </p>
 
-        <p>
+        <p class="game-title">
           CHUNITHM
         </p>
 
@@ -395,9 +397,24 @@
           CLASS --
         </p>
 
+        <p class="game-title">
+          オンゲキ
+        </p>
+
+        <p id="ongekiRatingPreview">
+          Rating --
+        </p>
+
+        <p id="ongekiLevelPreview">
+          プレイヤーレベル --
+        </p>
+
+        <p id="ongekiShooterPreview">
+          シューターランク --
+        </p>
+
         </div>
 
-  <!-- ここまで maimai -->
 
 <!-- ここから Chunithm -->
 
@@ -444,12 +461,52 @@
     </option>
 
   </select>
-    
-  </div>
   
 </section>
 
   </div>
+
+<!-- ここまで Chunithm -->
+
+<!-- ここから Ongeki -->
+
+<section class="game-section">
+
+  <h2>オンゲキ</h2>
+
+  <label for="ongekiRating">
+    Rating
+  </label>
+
+  <input
+    type="text"
+    id="ongekiRating"
+    placeholder="例：18.250"
+  />
+
+  <label for="ongekiLevel">
+    プレイヤーレベル
+  </label>
+
+  <input
+    type="text"
+    id="ongekiLevel"
+    placeholder="例：65"
+  />
+
+  <label for="ongekiShooterPoint">
+    シューターポイント
+  </label>
+
+  <input
+    type="text"
+    id="ongekiShooterPoint"
+    placeholder="例：12800"
+  />
+
+</section>
+
+</div>
 
   <script src="script.js"></script>
 
